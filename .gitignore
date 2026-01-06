@@ -39,3 +39,5 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+LOGIC.md
+LOGICA_PASO_A_PASO.md
